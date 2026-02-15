@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de jeux</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+   <div class="container">
+     <div class="menu" id="left">
+
+        <div class="memory_buttons">
+          <button class="button6">6 Cartes</button>
+          <button class="button12">12 Cartes</button>
+          <button class="button24">24 Cartes</button>
+        </div>
+        
+        <div class="break_out_buttons">
+          <button class="x1">x1</button>
+          <button class="x2">x2</button>
+          <button class="x3">x3</button>
+        </div>
+
+        <div class="space_invaders_buttons">
+           <button class="easy">Simple</button>
+           <button class="normal">Normal</button>
+           <button class="hard">Difficile</button>
+        </div>
+
+        <div class="chess_go">
+          <div class="start">Commencer</div>
+          <div class="playTurn" style="display: none;"></div> 
+          <button class="rotateBoard" style="display: none;">Tourner</button>
+        </div>
+
+        <img src="" alt="picture" id="memoryImg" style="display: none;">
+
+     </div>
+     <div class="game_grid">
+        <div class="main">
+            <div class="option first"><h4>Memory</h4></div>
+            <div class="option second"><h4>Space invaders</h4></div>
+            <div class="option third"><h4>Jeu d'échecs</h4></div>
+            <div class="option fourth"><h4>Break out</h4></div>
+        </div>
+        <div class="memory"></div>
+        <div class="space_invaders"></div>
+        <div class="chess_game"></div>
+        <div class="break_out">
+          <h1 id="h1" style="z-index: 10;">Votre Score</h1>
+        </div>
+     </div>
+     <div class="menu" id="right">
+        <div class="explication1">
+            Tournez deux cartes Si les deux cartes
+            forment une paire identique, le joueur 
+            garde les cartes et rejouer.
+            Il s'agit d'une imitation du jeu populaire de cartes "Memory"
+        </div>
+
+        <div class="explication2">
+            contrôlez la raquette en la déplaçant horizontalement de gauche à droite.
+            Vous gagnez le niveau lorsque toutes les briques ont été éliminées.
+            Il s'agit d'une imitation du jeu retro "Break out"
+        </div>
+
+        <div class="explication3">
+            Tirez (&#8593; ou taper le cadre) sur tous les envahisseurs,détruisez les tous pour gagner .
+            Appuyer sur &#8592;(ou taper a gauche) ou sur &#8594;(ou taper a droite) pour vous deplacer.
+            Il s'agit d'une imitation du jeu retro "space invaders" 
+        </div>
+
+        <div class="explication4">
+           Les échecs se jouent sur un échiquier de 8x8. Au début, chaque joueur a 16 pièces.
+           Le but du jeu est de capturer le roi de l'adversaire, une situation appelée échec et mat.
+           Il s'agit d'une version digital du jeu classique d'échec. 
+        </div>
+
+        <div class="status">
+          <p style="color: #c4fa73;">Score:<span id="yourScore"></span></p>
+          <p style="color: #f85151;">Ratés:<span id="yourMiss"></span></p>
+          <p style="color: #f8c15a;">Essaies:<span id="yourTries"></span></p>
+        </div>
+
+        <div class="lifeCount"></div>
+        <div class="result"></div>
+        <div class="playInfo" style="display: none;"></div>
+        <button id="return" style="display: none;">Retourner</button>
+
+     </div>
+   </div>
+   <script type="module" src="content1.js"></script>
+</body>
+</html>
